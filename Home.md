@@ -1,1 +1,1 @@
-Welcome to the Sound_Havoc wiki!
+Welcome to the Sound Havoc wiki!
