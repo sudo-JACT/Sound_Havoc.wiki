@@ -1,4 +1,4 @@
-LV2 is an open-source standard for audio plugins, designed to be highly modular and flexible. The modularity of LV2 allows developers to create plugins that can be used in a versatile and customized way, adapting to different musical and technical needs.
+[LV2](https://lv2plug.in/ns/lv2core) is an open-source standard for audio plugins, designed to be highly modular and flexible. The modularity of LV2 allows developers to create plugins that can be used in a versatile and customized way, adapting to different musical and technical needs.
 
 One of the strengths of LV2 is its structure, which provides for a clear division between metadata and code. The metadata describes the capabilities of the plugin, while the code implements the actual functionality. This approach allows for greater flexibility and ease of update, as metadata can be modified without altering the underlying code.
 
